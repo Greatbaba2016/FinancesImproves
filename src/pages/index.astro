@@ -1,0 +1,169 @@
+---
+const businessName = "Your Business Name";
+const tagline = "Ideas, Products and Solutions for a Better Future";
+const description = "Discover practical solutions, valuable resources and innovative products designed to help you move forward.";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{businessName} | Official Website</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo { font-size: 22px; font-weight: bold; }
+
+    nav a {
+      margin-left: 22px;
+      color: #172033;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 110px 8%;
+      background: #101d36;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 64px);
+      line-height: 1.15;
+      max-width: 850px;
+      margin: 0 auto 25px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #d4dbea;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: #fff;
+      color: #101d36;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 75px 8%; }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 35px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      padding: 30px;
+      border: 1px solid #e8eaf0;
+      border-radius: 9px;
+    }
+
+    .card h3 { margin-bottom: 12px; }
+
+    .about {
+      background: #f5f7fa;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    footer {
+      background: #101d36;
+      color: white;
+      text-align: center;
+      padding: 30px 8%;
+    }
+
+    footer a { color: white; margin: 0 10px; }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 15px; }
+      nav a { margin: 0 7px; }
+      .hero { padding: 80px 7%; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">{businessName}</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>{tagline}</h1>
+      <p>{description}</p>
+      <a class="button" href="#services">Explore Our Offerings</a>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">What We Offer</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Our Products</h3>
+          <p>Explore our products and practical solutions.</p>
+        </article>
+        <article class="card">
+          <h3>Our Services</h3>
+          <p>Discover services designed around your needs.</p>
+        </article>
+        <article class="card">
+          <h3>Resources</h3>
+          <p>Access useful information, insights and resources.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">About Us</h2>
+      <p>We are committed to delivering useful products, meaningful solutions and valuable experiences.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+    <p>Contact: your@email.com</p>
+  </footer>
+</body>
+</html>
