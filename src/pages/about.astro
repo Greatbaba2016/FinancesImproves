@@ -69,6 +69,13 @@ const description = "Learn about our mission, vision and commitment to deliverin
       padding: 30px;
     }
 
+    footer a {
+      color: #d4dbea;
+      text-decoration: none;
+      margin-top: 10px;
+      display: inline-block;
+    }
+
     @media (max-width: 600px) {
       header { flex-direction: column; gap: 15px; }
       nav a { margin: 0 7px; }
@@ -83,8 +90,9 @@ const description = "Learn about our mission, vision and commitment to deliverin
     <nav>
       <a href="/">Home</a>
       <a href="/about">About</a>
-      <a href="/#services">Services</a>
-      <a href="/#contact">Contact</a>
+      <a href="/products">Products</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
     </nav>
   </header>
 
@@ -117,6 +125,7 @@ const description = "Learn about our mission, vision and commitment to deliverin
 
   <footer>
     <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+    <a href="/privacy">Privacy Policy</a>
   </footer>
 </body>
 </html>
