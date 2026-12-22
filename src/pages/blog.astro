@@ -1,0 +1,116 @@
+---
+const businessName = "Your Business Name";
+const pageTitle = "Blog & Resources";
+const description = "Explore useful articles, insights, guides and resources.";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{pageTitle} | {businessName}</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172033;
+      line-height: 1.7;
+      background: #fff;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo { font-size: 22px; font-weight: bold; }
+
+    nav a {
+      margin-left: 20px;
+      color: #172033;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 85px 8%;
+      background: #101d36;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 { font-size: 45px; margin-bottom: 15px; }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #d4dbea;
+    }
+
+    main { padding: 65px 8%; }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      border: 1px solid #e8eaf0;
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .card-content { padding: 25px; }
+
+    .category {
+      color: #526b9a;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .card h3 { margin: 10px 0; }
+
+    .card p { color: #536078; }
+
+    .read-more {
+      display: inline-block;
+      margin-top: 18px;
+      color: #172033;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .newsletter {
+      margin-top: 65px;
+      padding: 45px 20px;
+      text-align: center;
+      background: #f5f7fa;
+      border-radius: 9px;
+    }
+
+    footer {
+      background: #101d36;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 15px; }
+      nav a { margin: 0 7px; }
+      .hero h1 { font-size: 35
