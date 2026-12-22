@@ -13,7 +13,11 @@ const description = "Explore useful articles, insights, guides and resources.";
   <title>{pageTitle} | {businessName}</title>
 
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     body {
       font-family: Arial, sans-serif;
@@ -30,7 +34,10 @@ const description = "Explore useful articles, insights, guides and resources.";
       border-bottom: 1px solid #eee;
     }
 
-    .logo { font-size: 22px; font-weight: bold; }
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
 
     nav a {
       margin-left: 20px;
@@ -46,7 +53,10 @@ const description = "Explore useful articles, insights, guides and resources.";
       text-align: center;
     }
 
-    .hero h1 { font-size: 45px; margin-bottom: 15px; }
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
 
     .hero p {
       max-width: 650px;
@@ -54,7 +64,9 @@ const description = "Explore useful articles, insights, guides and resources.";
       color: #d4dbea;
     }
 
-    main { padding: 65px 8%; }
+    main {
+      padding: 65px 8%;
+    }
 
     .section-title {
       text-align: center;
@@ -69,12 +81,10 @@ const description = "Explore useful articles, insights, guides and resources.";
     }
 
     .card {
+      padding: 25px;
       border: 1px solid #e8eaf0;
       border-radius: 9px;
-      overflow: hidden;
     }
-
-    .card-content { padding: 25px; }
 
     .category {
       color: #526b9a;
@@ -83,9 +93,13 @@ const description = "Explore useful articles, insights, guides and resources.";
       text-transform: uppercase;
     }
 
-    .card h3 { margin: 10px 0; }
+    .card h3 {
+      margin: 10px 0;
+    }
 
-    .card p { color: #536078; }
+    .card p {
+      color: #536078;
+    }
 
     .read-more {
       display: inline-block;
@@ -110,7 +124,82 @@ const description = "Explore useful articles, insights, guides and resources.";
       padding: 30px;
     }
 
+    footer a {
+      color: white;
+      margin: 0 10px;
+    }
+
     @media (max-width: 600px) {
-      header { flex-direction: column; gap: 15px; }
-      nav a { margin: 0 7px; }
-      .hero h1 { font-size: 35
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero h1 {
+        font-size: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">{businessName}</div>
+
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/products">Products</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Blog & Resources</h1>
+    <p>Discover useful ideas, practical guides, insights and resources to help you move forward.</p>
+  </section>
+
+  <main>
+    <h2 class="section-title">Latest Articles & Resources</h2>
+
+    <div class="grid">
+      <article class="card">
+        <span class="category">Guides</span>
+        <h3>Practical Guides and Insights</h3>
+        <p>Explore helpful information, useful ideas and practical steps for achieving your goals.</p>
+        <a class="read-more" href="/contact">Learn More →</a>
+      </article>
+
+      <article class="card">
+        <span class="category">Resources</span>
+        <h3>Useful Tools and Resources</h3>
+        <p>Discover resources designed to make everyday tasks easier and more productive.</p>
+        <a class="read-more" href="/products">Explore Resources →</a>
+      </article>
+
+      <article class="card">
+        <span class="category">Insights</span>
+        <h3>Ideas for the Future</h3>
+        <p>Read about new ideas, opportunities and developments that can help you grow.</p>
+        <a class="read-more" href="/about">Discover More →</a>
+      </article>
+    </div>
+
+    <section class="newsletter">
+      <h2>Stay Connected</h2>
+      <p>Have a question or want to learn more about what we offer?</p>
+      <a class="read-more" href="/contact">Contact Us →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+    <p><a href="/privacy">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
