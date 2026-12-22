@@ -1,0 +1,153 @@
+---
+const businessName = "Your Business Name";
+const pageTitle = "Privacy Policy";
+const lastUpdated = "December 2026";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Read our privacy policy and learn how we handle personal information." />
+  <title>{pageTitle} | {businessName}</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172033;
+      line-height: 1.8;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo { font-size: 22px; font-weight: bold; }
+
+    nav a {
+      margin-left: 20px;
+      color: #172033;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 70px 8%;
+      background: #101d36;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 { font-size: 42px; }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 55px 25px;
+    }
+
+    main section { margin-bottom: 35px; }
+
+    h2 { font-size: 23px; margin-bottom: 10px; }
+
+    p { margin-bottom: 12px; }
+
+    footer {
+      background: #101d36;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 15px; }
+      nav a { margin: 0 7px; }
+      .hero h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">{businessName}</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/products">Products</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Privacy Policy</h1>
+    <p>How we handle and protect your information.</p>
+  </section>
+
+  <main>
+    <p><strong>Last Updated:</strong> {lastUpdated}</p>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>Welcome to {businessName}. We respect your privacy and are committed to handling personal information responsibly when you use our website.</p>
+    </section>
+
+    <section>
+      <h2>2. Information We May Collect</h2>
+      <p>Depending on how you interact with our website, we may collect information such as your name, email address, contact details and information you voluntarily provide.</p>
+    </section>
+
+    <section>
+      <h2>3. How We Use Information</h2>
+      <p>Information may be used to respond to enquiries, provide requested services, improve our website, communicate updates and maintain website security.</p>
+    </section>
+
+    <section>
+      <h2>4. Cookies and Website Analytics</h2>
+      <p>Our website or its service providers may use cookies and similar technologies to understand website usage, improve performance and enhance user experience. Any use of these technologies should be disclosed and configured according to applicable requirements.</p>
+    </section>
+
+    <section>
+      <h2>5. Sharing of Information</h2>
+      <p>We do not sell personal information. Information may be shared with service providers where necessary to operate our website or provide services, or where required by law.</p>
+    </section>
+
+    <section>
+      <h2>6. Data Security</h2>
+      <p>We take reasonable measures to protect information against unauthorized access, alteration, disclosure or destruction.</p>
+    </section>
+
+    <section>
+      <h2>7. Your Privacy Rights</h2>
+      <p>Depending on applicable laws, you may have rights to access, correct, delete or restrict the processing of your personal information.</p>
+    </section>
+
+    <section>
+      <h2>8. Third-Party Websites</h2>
+      <p>Our website may contain links to external websites. We are not responsible for the privacy practices of those websites.</p>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this policy when our practices or legal requirements change. Updated versions will be published on this page.</p>
+    </section>
+
+    <section>
+      <h2>10. Contact Us</h2>
+      <p>For privacy-related questions or requests, contact us at:</p>
+      <p><strong>Email:</strong> your@email.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+  </footer>
+</body>
+</html>
