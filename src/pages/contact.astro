@@ -1,0 +1,139 @@
+---
+const businessName = "Your Business Name";
+const pageTitle = "Contact Us";
+const description = "Get in touch with us for enquiries, support and business opportunities.";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{pageTitle} | {businessName}</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172033;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo { font-size: 22px; font-weight: bold; }
+
+    nav a {
+      margin-left: 20px;
+      color: #172033;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 85px 8%;
+      background: #101d36;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 { font-size: 45px; margin-bottom: 15px; }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #d4dbea;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 65px 25px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      padding: 30px;
+      border: 1px solid #e8eaf0;
+      border-radius: 9px;
+    }
+
+    .card h2 { margin-bottom: 12px; }
+
+    .card a {
+      color: #172033;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #101d36;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 15px; }
+      nav a { margin: 0 7px; }
+      .hero h1 { font-size: 35px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">{businessName}</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/products">Products</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Contact Us</h1>
+    <p>We would like to hear from you. Get in touch with us for enquiries, support and opportunities.</p>
+  </section>
+
+  <main>
+    <div class="contact-grid">
+      <article class="card">
+        <h2>Email Us</h2>
+        <p>Send us your questions and enquiries.</p>
+        <a href="mailto:your@email.com">your@email.com</a>
+      </article>
+
+      <article class="card">
+        <h2>Business Enquiries</h2>
+        <p>Contact us about partnerships, collaborations and business opportunities.</p>
+        <a href="mailto:your@email.com">Send an enquiry</a>
+      </article>
+
+      <article class="card">
+        <h2>Customer Support</h2>
+        <p>We are available to help with questions about our products and services.</p>
+        <a href="mailto:your@email.com">Get support</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+  </footer>
+</body>
+</html>
