@@ -103,6 +103,8 @@ const description = "Explore our products, services and practical solutions.";
       padding: 30px;
     }
 
+    footer a { color: white; }
+
     @media (max-width: 600px) {
       header { flex-direction: column; gap: 15px; }
       nav a { margin: 0 7px; }
@@ -117,8 +119,9 @@ const description = "Explore our products, services and practical solutions.";
     <nav>
       <a href="/">Home</a>
       <a href="/about">About</a>
-      <a href="/products">Products & Services</a>
-      <a href="/#contact">Contact</a>
+      <a href="/products">Products</a>
+      <a href="/blog">Blog</a>
+      <a href="/contact">Contact</a>
     </nav>
   </header>
 
@@ -173,12 +176,13 @@ const description = "Explore our products, services and practical solutions.";
     <section class="cta">
       <h2>Interested in What We Offer?</h2>
       <p>Get in touch to learn more about our products and services.</p>
-      <a href="/#contact">Contact Us</a>
+      <a href="/contact">Contact Us</a>
     </section>
   </main>
 
   <footer>
     <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+    <p><a href="/privacy">Privacy Policy</a></p>
   </footer>
 </body>
 </html>
