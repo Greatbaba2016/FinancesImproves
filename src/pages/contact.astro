@@ -19,6 +19,7 @@ const description = "Get in touch with us for enquiries, support and business op
       font-family: Arial, sans-serif;
       color: #172033;
       line-height: 1.7;
+      background: #fff;
     }
 
     header {
@@ -85,6 +86,11 @@ const description = "Get in touch with us for enquiries, support and business op
       padding: 30px;
     }
 
+    footer a {
+      color: white;
+      margin: 0 10px;
+    }
+
     @media (max-width: 600px) {
       header { flex-direction: column; gap: 15px; }
       nav a { margin: 0 7px; }
@@ -134,6 +140,7 @@ const description = "Get in touch with us for enquiries, support and business op
 
   <footer>
     <p>&copy; {new Date().getFullYear()} {businessName}. All rights reserved.</p>
+    <p><a href="/privacy">Privacy Policy</a></p>
   </footer>
 </body>
 </html>
